@@ -73,13 +73,3 @@ src/
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## License
-
-MIT License - feel free to use this project for your own purposes.
-
----
-
-Built with ❤️ by the ResumeCraft team
-=======
-# ResumeFlow
->>>>>>> 0af976a0c12ce63f30225b452afd43559b2cd6cb
