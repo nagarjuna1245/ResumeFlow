@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ResumeCraft - Free Online Resume Builder
 
 ResumeCraft is a modern, ATS-friendly resume builder built with React, Vite, and Tailwind CSS. Create professional resumes with 60+ templates - completely free, no watermark, no credit card required.
@@ -79,3 +80,6 @@ MIT License - feel free to use this project for your own purposes.
 ---
 
 Built with ❤️ by the ResumeCraft team
+=======
+# ResumeFlow
+>>>>>>> 0af976a0c12ce63f30225b452afd43559b2cd6cb
