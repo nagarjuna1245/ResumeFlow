@@ -3,15 +3,27 @@
 
 ResumeCraft is a modern, ATS-friendly resume builder built with React, Vite, and Tailwind CSS. Create professional resumes with 60+ templates - completely free, no watermark, no credit card required.
 
-## 📸 Screenshots
 
-### 🏠 Home Page
+## 📸 ResumeFlow Screenshots
 
-![ResumeFlow Home](public/screenshots/resumeflow-home.png)
-
-### 🔐 Login Page
-
-![ResumeFlow Login](public/screenshots/resumeflow-login.png)
+<table>
+  <tr>
+    <td align="center">
+      <strong>🏠 Home Page</strong>
+    </td>
+    <td align="center">
+      <strong>🔐 Login Page</strong>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="public/screenshots/resumeflow-home.png" width="450" alt="ResumeFlow Home Page"/>
+    </td>
+    <td>
+      <img src="public/screenshots/resumeflow-login.png" width="450" alt="ResumeFlow Login Page"/>
+    </td>
+  </tr>
+</table>
 
 ## Features
 
